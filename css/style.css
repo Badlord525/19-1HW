@@ -1,0 +1,8 @@
+  #weather {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    border: 1px solid #ccc;
+    display: inline-block;
+    border-radius: 8px;
+    background: #f0f0f0;
+  }
